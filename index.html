@@ -408,10 +408,7 @@
 
             <p>Play our sample cricket theme audio.</p>
 
-            <audio controls preload="none">
-              <source src="audio/cricket-theme.mp3" type="audio/mpeg">
-              <source src="audio/cricket-theme.ogg" type="audio/ogg">
-
+            <audio controls preload="metadata" src="cricket.mpeg">
               Your browser does not support the audio element.
             </audio>
 
@@ -430,9 +427,7 @@
               Add a short cricket training or equipment demonstration video.
             </p>
 
-            <video controls preload="metadata" poster="images/hero-cricket.svg">
-
-              <source src="videos/cricket-demo.mp4" type="video/mp4">
+            <video controls preload="metadata" poster="images/cricket.jpeg" src="cricket.mp4">
 
               Your browser does not support the video element.
             </video>
@@ -446,7 +441,7 @@
         <div class="music-control">
 
           <audio id="backgroundMusic" loop preload="none">
-            <source src="audio/cricket-theme.mp3" type="audio/mpeg">
+            <source src="cricket.mpeg" type="mpeg">
           </audio>
 
           <button id="musicButton" class="button button-primary" type="button">
@@ -478,10 +473,10 @@
 
           <div class="video-embed">
 
-            <iframe src="https://www.youtube.com/embed/6L6XqWoS8wY" title="Cricket video demonstration" loading="lazy"
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/3yiWqnKl7lQ?si=eGgbFvB706hW8Xpj"
+              title="YouTube video player" frameborder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
-            </iframe>
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
           </div>
 
